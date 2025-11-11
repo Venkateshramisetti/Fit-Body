@@ -1,0 +1,64 @@
+.exercise-media {
+  border: 2px dashed #ffeb3b;
+  border-radius: 8px;
+  padding: 12px;
+  color: #ffeb3b;
+}
+
+.media-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.upload-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  background-color: #333;
+  color: #ffeb3b;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upload-btn input[type="file"] {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.url-input {
+  flex: 1;
+  background-color: #1e1e1e;
+  border: 1px solid #444;
+  color: #ffeb3b;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.media-preview {
+  margin-top: 8px;
+}
+
+.video-el, .image-el {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.video-placeholder {
+  background-color: #1e1e1e;
+  border: 2px dashed #ffeb3b;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  color: #ffeb3b;
+  font-weight: 600;
+}

@@ -1,0 +1,26 @@
+/* View toggle styles for workout pages */
+.view-toggle {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.view-toggle button {
+  padding: 8px 16px;
+  border: 1px solid #007bff;
+  background-color: transparent;
+  color: #007bff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.view-toggle button.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.view-toggle button:hover:not(.active) {
+  background-color: rgba(0, 123, 255, 0.1);
+}

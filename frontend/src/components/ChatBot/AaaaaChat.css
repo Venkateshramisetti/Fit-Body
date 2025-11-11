@@ -1,0 +1,13 @@
+.container { max-width: 900px; margin: 0 auto; padding: 24px; }
+.header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.header h1 { font-size: 20px; margin: 0; }
+.chat { background: #122a13; border: 1px solid #1f2743; border-radius: 12px; height: 65vh; overflow: auto; padding: 16px; }
+.msg { padding: 10px 12px; border-radius: 10px; max-width: 80%; margin: 8px 0; white-space: pre-wrap; line-height: 1.5; }
+.user { background: #294bff22; border: 1px solid #294bff66; margin-left: auto; }
+.model { background: #1a2140; border: 1px solid #2a355e; }
+.inputRow { display: flex; gap: 8px; margin-top: 12px; }
+input[type="text"] { flex: 1; padding: 12px; border-radius: 10px; border: 1px solid #1f2743; background: #0f1428; color: #e6e9ef; }
+button { padding: 10px 14px; border-radius: 10px; border: 1px solid #294bff66; background: #294bff33; color: #0b1020; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.notice { font-size: 12px; color: #aab0c0; margin-top: 8px; }
+.aaaaa-chat-wrapper { background: #0b1020; color: #e6e9ef; min-height: calc(100vh - 160px); padding-top: 12px; }

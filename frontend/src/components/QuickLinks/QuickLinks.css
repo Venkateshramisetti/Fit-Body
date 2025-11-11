@@ -1,0 +1,53 @@
+/* QuickLinks Component Styles */
+.quick-links-section {
+  margin-bottom: 40px;
+}
+
+.quick-links-section h3 {
+  text-align: center;
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.quick-links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.quick-link-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quick-link-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.quick-link-icon {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.quick-link-text {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+@media (max-width: 480px) {
+  .quick-link-icon {
+    font-size: 2rem;
+  }
+
+  .quick-link-text {
+    font-size: 0.95rem;
+  }
+}

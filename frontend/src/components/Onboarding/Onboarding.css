@@ -1,0 +1,263 @@
+.onboarding-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 20px;
+}
+
+.onboarding-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+  overflow: hidden;
+}
+
+.onboarding-header {
+  padding: 25px 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.onboarding-header h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress {
+  height: 100%;
+  background-color: #4caf50;
+  transition: width 0.3s ease;
+}
+
+.step-indicator {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+.onboarding-content {
+  padding: 30px;
+}
+
+.onboarding-step h3 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.goal-options, .fitness-options {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.goal-option, .fitness-option {
+  flex: 1;
+  background-color: #f9f9f9;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.goal-option:hover, .fitness-option:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.goal-option.selected, .fitness-option.selected {
+  border-color: #4caf50;
+  background-color: #f1f8e9;
+}
+
+.goal-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.goal-option h4, .fitness-option h4 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.goal-option p, .fitness-option p {
+  color: #666;
+  font-size: 14px;
+}
+
+.slider-container {
+  margin-bottom: 30px;
+}
+
+.slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: #e0e0e0;
+  outline: none;
+  -webkit-appearance: none;
+  margin-bottom: 15px;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #4caf50;
+  cursor: pointer;
+}
+
+.slider-value {
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+}
+
+.equipment-options, .diet-options, .health-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.equipment-option, .diet-option, .health-option {
+  background-color: #f9f9f9;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.equipment-option.selected, .diet-option.selected, .health-option.selected {
+  border-color: #4caf50;
+  background-color: #f1f8e9;
+}
+
+.health-note {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.summary-section {
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.summary-section h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.summary-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.summary-item {
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 10px 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.summary-label {
+  font-weight: bold;
+  color: #555;
+  margin-right: 5px;
+}
+
+.summary-value {
+  color: #333;
+}
+
+.onboarding-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 30px;
+  border-top: 1px solid #eee;
+  background-color: #f9f9f9;
+}
+
+.prev-btn, .next-btn, .submit-btn {
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.prev-btn {
+  background-color: #f5f5f5;
+  color: #555;
+  border: 1px solid #ddd;
+}
+
+.prev-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.next-btn, .submit-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+}
+
+.next-btn:hover, .submit-btn:hover {
+  background-color: #388e3c;
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.prev-btn:disabled, .next-btn:disabled, .submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin: 0 30px 20px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .goal-options, .fitness-options {
+    flex-direction: column;
+  }
+  
+  .equipment-options, .diet-options, .health-options {
+    grid-template-columns: 1fr;
+  }
+  
+  .summary-items {
+    grid-template-columns: 1fr;
+  }
+}

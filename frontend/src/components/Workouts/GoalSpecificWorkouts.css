@@ -1,0 +1,200 @@
+.goal-specific-workouts {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.goal-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.goal-tab {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.goal-tab:hover {
+  color: #4caf50;
+}
+
+.goal-tab.active {
+  color: #4caf50;
+  border-bottom-color: #4caf50;
+}
+
+.goal-content {
+  min-height: 400px;
+}
+
+.plan-header {
+  margin-bottom: 20px;
+}
+
+.plan-header h3 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.plan-meta {
+  display: flex;
+  gap: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.workouts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.workout-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.workout-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.workout-day {
+  display: inline-block;
+  background-color: #4caf50;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.workout-title {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.workout-focus, .workout-duration {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.focus-label, .duration-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.exercise-list {
+  margin-top: 20px;
+}
+
+.exercise-list h4 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.exercise-item {
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dashed #eee;
+}
+
+.exercise-item:last-child {
+  border-bottom: none;
+}
+
+.exercise-name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.exercise-details {
+  color: #666;
+  font-size: 14px;
+}
+
+.exercise-notes {
+  font-style: italic;
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.workout-notes {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.workout-notes h4 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.workout-notes p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.no-plans-message {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.loading-spinner {
+  text-align: center;
+  padding: 40px;
+  color: #4caf50;
+  font-size: 18px;
+}
+
+.error-message {
+  text-align: center;
+  padding: 20px;
+  color: #f44336;
+  background-color: #ffebee;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .workouts-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .goal-tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .goal-tab {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+  }
+}

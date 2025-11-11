@@ -1,0 +1,514 @@
+/* Meals Component Styles */
+.meals-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.meals-container h2 {
+  text-align: center;
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  padding-top: 20px;
+}
+
+.meals-description {
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+/* Goal Selection */
+/* .goal-selection {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+} */
+
+.goal-btn {
+  padding: 12px 24px;
+  border: 2px solid #ddd;
+  background-color: white;
+  color: #333;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.goal-btn:hover {
+  border-color: #4CAF50;
+  color: #4CAF50;
+  transform: translateY(-2px);
+}
+
+.goal-btn.active {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  border-color: #4CAF50;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Meal Plans Section */
+.meal-plans-section {
+  margin-bottom: 60px;
+}
+
+.meal-plans-section h3 {
+  text-align: center;
+  color: #333;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.meal-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.meal-plan-card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.meal-plan-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.meal-plan-header {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: white;
+  padding: 15px 20px;
+}
+
+.meal-plan-header h4 {
+  margin: 0;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.meal-items {
+  padding: 20px;
+}
+
+.meal-item {
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.meal-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.meal-item h5 {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.meal-item p {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Nutrition Tips Section */
+.nutrition-tips-section {
+  background-color: #131313;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 40px;
+}
+
+.nutrition-tips-section h3 {
+  text-align: center;
+  color: #c51616;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.nutrition-tips-list {
+  list-style: none;
+  padding: 0;
+  max-width: 800px;
+  margin: 0 0 0 24%;
+  
+}
+
+.nutrition-tip {
+  padding: 12px 0;
+  /* border-bottom: 1px solid #c51616; */
+  color: #dcdfdfe9;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+ 
+}
+
+.nutrition-tip:last-child {
+  border-bottom: none;
+}
+
+.tip-icon {
+  color: #c51616;
+  font-size: 2rem;
+  margin-right: 10px;
+  line-height: 1.2;
+}
+
+/* Back to Profile Button */
+.back-to-profile {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.back-btn {
+  background-color: #c51919;
+  color: white;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.back-btn:hover {
+  background-color: #830404;
+  /* border:2px solid #c51919; */
+  transform: translateY(-2px);
+}
+
+/* Login Prompt Styles */
+/* .login-prompt {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.login-btn,
+.signup-btn {
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.login-btn {
+  background-color: #333;
+  color: white;
+}
+
+.login-btn:hover {
+  background-color: #555;
+  transform: translateY(-2px);
+}
+
+.signup-btn {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: white;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(135deg, #45a049, #3d8b40);
+  transform: translateY(-2px);
+} */
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .meals-container {
+    padding: 15px;
+  }
+
+  .meals-container h2 {
+    font-size: 2rem;
+  }
+
+  .meals-description {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  .goal-selection {
+    gap: 10px;
+  }
+
+  .goal-btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .meal-plans-section h3,
+  .nutrition-tips-section h3 {
+    font-size: 1.5rem;
+  }
+
+  .meal-plans-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .nutrition-tips-section {
+    padding: 20px 15px;
+  }
+
+  .login-prompt {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .login-btn,
+  .signup-btn {
+    width: 200px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .meals-container h2 {
+    font-size: 1.8rem;
+  }
+
+  .meal-plan-header h4 {
+    font-size: 1.2rem;
+  }
+
+  .meal-item h5 {
+    font-size: 0.95rem;
+  }
+
+  .meal-item p {
+    font-size: 0.9rem;
+  }
+
+  .back-btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Diet Plan Section */
+.diet-plan-section {
+  margin: 0 auto 40px;
+}
+
+.diet-loading,
+.diet-error,
+.diet-empty {
+  text-align: center;
+  padding: 20px;
+  color: #ddd;
+}
+
+.diet-plan {
+  background-color: #131313;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(29, 19, 19, 0.621);
+  padding: 22px;
+  border: 2px solid transparent;
+  background-image: linear-gradient(55deg, #c51919, #1e1e1e), linear-gradient(55deg, #c51919, #1e1e1e);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+}
+
+.diet-header {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.diet-cover {
+  width: 100%;
+  height: 120px;
+  background-color: #131313;
+  /* background-image: url('./s'); */
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
+
+.diet-header-content h3 {
+  margin: 0 0 6px 0;
+  color:#dcdfdfe9;
+  font-size: 1.6rem;
+}
+
+.diet-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #dcdfdfe9;
+  font-weight: 600;
+}
+
+.diet-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: #121212;
+  background-color: #81C784;
+}
+
+.diet-badge.goal-bulk { background-color: #f44336; color: #fff; }
+.diet-badge.goal-cut { background-color: #4CAF50; color: #fff; }
+.diet-badge.goal-recomposition { background-color: #ffeb3b; color: #121212; }
+
+.diet-sep { opacity: 0.6; }
+
+.diet-type { color: #dcdfdfe9; }
+
+.diet-desc { color: #dcdfdfe9; margin-top: 8px; }
+
+.macro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.macro-card {
+  background-color: #dcdfdfe9;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.macro-label { color: #dcdfdfe9; font-size: 0.9rem; }
+.macro-value { color: #dcdfdfe9; font-size: 1.2rem; font-weight: bold; }
+
+.meals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.meal-card {
+  background-color: #131313;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.meal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+
+.meal-image {
+  width: 100%;
+  height: 120px;
+  background-size: cover;
+  background-position: center;
+}
+
+.meal-content { padding: 14px; }
+.meal-name { color: #e0e0e0; margin: 0 0 6px; }
+.meal-desc { color: #b0bec5; margin: 0 0 10px; }
+
+.meal-macros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #cfd8dc;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.meal-time {
+  color: #81C784;
+  font-weight: 700;
+}
+
+.diet-answers {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+}
+/* .answer-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #c7c7c7;
+}
+.answer-label {
+  font-weight: 600;
+  color: #e2e2e2;
+}
+.answer-value {
+  font-weight: 500;
+} */
+
+@media (max-width: 768px) {
+  .diet-header { grid-template-columns: 1fr; }
+}
+
+/* Summary section simplified - show answers side by side */
+.diet-summary {
+  margin: 12px 0 18px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.03);
+}
+.answers-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.answer-pill {
+  padding: 8px 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.04);
+  color: #e2e2e2;
+  font-weight: 600;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .answers-row { grid-template-columns: 1fr; }
+}
+
+.summary-row {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin: 4px 0;
+}
+.summary-label {
+  font-weight: 600;
+  color: #e2e2e2;
+}
+.summary-value {
+  color: #c7c7c7;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  .diet-summary { padding: 10px 12px; }
+  .summary-row { flex-direction: column; gap: 4px; }
+}

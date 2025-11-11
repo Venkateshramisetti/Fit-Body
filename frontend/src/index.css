@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-red: #c41e3a;
+  --dark-red: #8b0000;
+  --light-red: #ff6b6b;
+  --red-accent: #ff4040;
+  --red-gradient-start: #8b0000;
+  --red-gradient-end: #c41e3a;
+}
+
+/* Base font smoothing defaults preserved */
+body {
+  @apply m-0 antialiased;
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+/* Global button styling */
+.btn-primary {
+  background: var(--primary-red);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--dark-red);
+}
+
+/* Card styling */
+.card {
+  background: #1a1a1a;
+  border: 1px solid var(--primary-red);
+}
+
+/* Gradient backgrounds */
+.red-gradient {
+  background: linear-gradient(135deg, var(--red-gradient-start), var(--red-gradient-end));
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}

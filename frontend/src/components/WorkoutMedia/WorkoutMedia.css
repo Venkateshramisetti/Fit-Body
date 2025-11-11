@@ -1,0 +1,11 @@
+.workout-media { padding: 16px; background: #fff; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.08); margin: 16px 0; }
+.wm-title { font-size: 18px; font-weight: 600; margin-bottom: 12px; }
+.wm-inputs { display: flex; gap: 16px; flex-wrap: wrap; }
+.wm-field { display: flex; flex-direction: column; gap: 6px; }
+.wm-label { font-size: 14px; color: #444; }
+.wm-text { padding: 10px; border: 1px solid #e1e5e9; border-radius: 8px; width: 280px; }
+.wm-preview { margin-top: 12px; display: flex; justify-content: center; align-items: center; min-height: 200px; background: #fafbfc; border: 1px dashed #e1e5e9; border-radius: 12px; }
+.wm-media { max-width: 100%; max-height: 360px; border-radius: 8px; }
+.wm-placeholder { color: #888; }
+.wm-description { margin-top: 12px; }
+.wm-textarea { width: 100%; min-height: 100px; padding: 10px; border-radius: 8px; border: 1px solid #e1e5e9; }
